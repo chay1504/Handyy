@@ -1,0 +1,21 @@
+{
+    "camera_id": 0,
+    "detection_confidence": 0.8,
+    "tracking_confidence": 0.75,
+    "hand_preference": "right",
+    "max_hands": 1,
+    "gesture_cooldown_ms": 300,
+    "gesture_confirmation_frames": 1,
+    "gesture_sensitivity": 1.0,
+    "smoothing_factor": 0.7,
+    "stability_threshold": 50,
+    "enable_global_mode": true,
+    "show_skeleton": true,
+    "show_fps": true,
+    "window_size": [
+        800,
+        600
+    ],
+    "minimize_to_tray": true,
+    "start_on_boot": false
+}

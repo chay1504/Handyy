@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+
+# Project specific
+.env
+gesture_control_app/__pycache__/
+gesture_control_app/config/profiles.json  # Optional: exclude user profiles if desired, but maybe keep default? I'll keep default but ignore changes? No, let's just ignore custom profiles if they make new ones. Actually, profiles.json seems like config. I'll leave it in for now as it has defaults.

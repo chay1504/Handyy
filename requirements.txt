@@ -1,0 +1,8 @@
+mediapipe
+opencv-python
+pyautogui
+numpy
+pillow
+pygetwindow
+pywin32
+groq

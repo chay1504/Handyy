@@ -1,0 +1,85 @@
+{
+  "Instagram": {
+    "gestures": {
+      "index_up": {
+        "action": "keyboard",
+        "key": "down",
+        "description": "Next reel (down arrow)"
+      },
+      "peace": {
+        "action": "keyboard",
+        "key": "up",
+        "description": "Previous reel (up arrow)"
+      },
+      "thumbs_up": {
+        "action": "click",
+        "button": "left",
+        "clicks": 2,
+        "description": "Like post/reel (double-tap)"
+      },
+      "palm_open": {
+        "action": "keyboard",
+        "key": "volumeup",
+        "description": "Volume Up"
+      },
+      "rock_sign": {
+        "action": "keyboard",
+        "key": "volumedown",
+        "description": "Volume Down"
+      }
+    },
+    "window_titles": [
+      "Instagram",
+      "instagram.com"
+    ]
+  },
+  "YouTube": {
+    "gestures": {
+      "peace": {
+        "action": "keyboard",
+        "key": "space",
+        "description": "Play/Pause video"
+      },
+      "thumbs_up": {
+        "action": "keyboard",
+        "key": "f",
+        "description": "Toggle fullscreen"
+      },
+      "palm_open": {
+        "action": "keyboard",
+        "key": "volumeup",
+        "description": "Volume Up"
+      },
+      "rock_sign": {
+        "action": "keyboard",
+        "key": "volumedown",
+        "description": "Volume Down"
+      }
+    },
+    "window_titles": [
+      "YouTube",
+      "youtube.com"
+    ]
+  },
+  "Global": {
+    "gestures": {
+      "index_up": {
+        "action": "none",
+        "description": "Idle - No action"
+      },
+      "palm_open": {
+        "action": "keyboard",
+        "key": "volumeup",
+        "description": "Volume Up"
+      },
+      "rock_sign": {
+        "action": "keyboard",
+        "key": "volumedown",
+        "description": "Volume Down"
+      }
+    },
+    "window_titles": [
+      "*"
+    ]
+  }
+}
